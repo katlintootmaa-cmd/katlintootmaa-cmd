@@ -34,6 +34,8 @@ DACA portfoolios meeldis mulle eriti andmete visualiseerimine. Visualiseerimise 
 
 ## Minu portfoolio
 
+[Minu tutvustusleht](https://katlintootmaa-cmd.github.io/tutvustusleht/)
+
 [Minu andmeanalüütiku portfoolios](https://katlintootmaa-cmd.github.io/daca-portfolio/) saad tutvuda minu projektidega ja vaadata, mida olen õppimise käigus teinud.
 
 ## Kontakt
